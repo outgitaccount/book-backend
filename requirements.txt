@@ -1,8 +1,9 @@
 fastapi
 uvicorn
+langchain-core
 langchain-openai
 langchain-qdrant
-langchain-core
+langchain-google-genai
 openai
 sqlalchemy
 pydantic
